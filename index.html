@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador de Pesos Mexicanos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="logo_banco.png" alt="Logo Empresarial" class="logo">
+        <h1>Contador de Monedas Mexicanas</h1>
+        <p class="subtitulo">Suma peso a peso hasta alcanzar $120 MXN y recibe una recompensa al lograrlo.</p>
+    </header>
+
+    <main>
+        <section class="instrucciones">
+            <h2>Instrucciones</h2>
+            <ol>
+                <li>Haz clic en el valor de moneda que deseas añadir.</li>
+                <li>Repite hasta llegar a $120 MXN exactos.</li>
+                <li>¡Al alcanzar $120, obtendrás una recompensa virtual!</li>
+            </ol>
+        </section>
+
+        <section class="contador">
+            <h2>Cantidad Acumulada</h2>
+            <div id="contador" class="contador-valor">$0.00</div>
+            <div class="monedas">
+                <button onclick="agregarMoneda(1)"    class="btn-moneda"><img src="peso1.png" alt="$1 MXN"> $1</button>
+                <button onclick="agregarMoneda(2)"    class="btn-moneda"><img src="peso2.png" alt="$2 MXN"> $2</button>
+                <button onclick="agregarMoneda(5)"    class="btn-moneda"><img src="peso5.png" alt="$5 MXN"> $5</button>
+                <button onclick="agregarMoneda(10)"   class="btn-moneda"><img src="peso10.png" alt="$10 MXN"> $10</button>
+                <button onclick="agregarMoneda(20)"   class="btn-moneda"><img src="peso20.png" alt="$20 MXN"> $20</button>
+            </div>
+        </section>
+
+        <section id="recompensa" class="recompensa oculto">
+            <img src="recompensa.png" alt="Recompensa" class="img-recompensa">
+            <h2>¡Felicidades!</h2>
+            <p>¡Has alcanzado los $120 MXN! Disfruta tu recompensa digital.</p>
+        </section>
+    </main>
+
+    <footer>
+        <small>© 2024 - Sitio especializado en el conteo de peso a peso - Empresarial / Bancario</small>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
